@@ -30,8 +30,7 @@ public class HeldItem {
     }
 
     public boolean blocksStatus(StatusEffect effect) {
-        if (effect != null && effect == protectsAgainst) {
-            return true;
+        if (effect != null && effect.getType() == protectsAgainst) {            return true;
         } else {
             return false;
         }
@@ -39,7 +38,7 @@ public class HeldItem {
 
     //message for toString. I just check to see what parameters have been tweaked in the held item and make a string based on that.
     public String toString() {
-        String info;
+        String info = "";
         if (attackMultiplier > 1.0) {
             info = " does " + attackMultiplier*100 + "% damage)";
         } else if (damageReduction > 0.0) {

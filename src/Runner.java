@@ -18,14 +18,19 @@ public class Runner {
         emberpup.setMove(2, "Agility", AttackCategories.BUFF, ElementTypes.FIRE, 1.0, 0, StatType.SPEED, 2, null);
         emberpup.setMove(3, "Toxic", AttackCategories.INFLICT, ElementTypes.FIRE, 0.90, 0, null, 0,
                 new StatusEffect(StatusTypes.POISON, 5, 4, 0));
+            
+        sproutle.setSprite(new Sprite(CharacterDex.ALL_SPRITES[0]));
+        emberpup.setSprite(new Sprite(CharacterDex.ALL_SPRITES[1]));
 
         // TODO (HeldItem team): give each Character a held item
 
-        Player you = new Player("You", sproutle);
-        Player rival = new Player("Rival", emberpup);
 
         // TODO (UsableItem team): give the human player three items
 
+        
+
+        Player you = new Player("You", sproutle);
+        Player rival = new Player("Rival", emberpup);
         Battle battle = new Battle(you, rival);
         battle.start();
     }

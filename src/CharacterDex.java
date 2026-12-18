@@ -13,7 +13,7 @@ public class CharacterDex {
             new Character("Magikarp", 20, .9, 1, new Type(ElementTypes.WATER), 10, 80),
             new Character("Torchic", 20, .9, 1, new Type(ElementTypes.WATER), 10, 80),
             new Character("Slug", 80, .5, 1, new Type(ElementTypes.GRASS), 200, 150),
-            new Character("Worm of Doom", 1, 0.5, 1, Type(ElementTypes.FIRE), 255, 255),
+            new Character("Worm of Doom", 1, 0.5, 1, new Type(ElementTypes.FIRE), 255, 255),
             new Character("Turtle", 100, 1.25, 1, new Type(ElementTypes.WATER), 3, 3), 
             new Character("Fish", 100, 1.0, 1, new Type(ElementTypes.WATER), 4, 2),
             new Character("Purrmafrost", 100, .5, 1, new Type(ElementTypes.WATER), 2, 7),
@@ -147,8 +147,8 @@ public class CharacterDex {
                     "        / _/ (        ) \\_ \\",
                     "              ( ____  )",
                     "               |     |",
-                    "               ^     ^"
-                    // from Samira Fraser
+                    "               ^     ^"                    // from Samira Fraser
+            },
         new String[]{
             " \\     /",
              "  o   o ",
@@ -182,11 +182,12 @@ public class CharacterDex {
                     "  /  \\",
                     " /    \\ ",
                     " ------"
-            }//fish - viola cafagna - original art
-                    " /\\,,,/\\       *",                                                                     
-                    ">|o x o|<     //",                                                                     
-                    " '-----'_____//",                                                                      
-                    " |  _______ |",                                                                     
+            }, // fish - vixola cafagna - original art
+            new String[] {
+                    " /\\,,,/\\       *",
+                    ">|o x o|<     /",
+                    " '-----'_____//",
+                    " |  _______ |",
                     " '_;_'  '_;_'"
             }, // Caroline Kam
             new String[] { 
@@ -228,7 +229,7 @@ public class CharacterDex {
             "                         "
             
             }
-    };
+        };
 
 
 
